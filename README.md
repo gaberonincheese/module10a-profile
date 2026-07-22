@@ -1,3 +1,5 @@
+# GitHub link: https://github.com/gaberonincheese/module10a-profile.git
+
 # Module 10A – Profile Component with State and Props
 
 ## Description
