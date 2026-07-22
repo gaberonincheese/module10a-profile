@@ -17,6 +17,11 @@
   }
 }
 
+ul {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
 .hero {
   position: relative;
 
